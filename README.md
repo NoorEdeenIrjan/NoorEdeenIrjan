@@ -1,4 +1,4 @@
-![Noor Edeen Irjan • Cybersecurity and AI research](banner.svg)
+[![Noor Edeen Irjan • Cybersecurity & AI Researcher • LinkedIn](banner.svg)](https://www.linkedin.com/in/noor-edeen-irjan-b1b3b7252/)
 
 # Noor Edeen Irjan
 
