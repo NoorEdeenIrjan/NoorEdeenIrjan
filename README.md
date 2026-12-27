@@ -1,10 +1,10 @@
-![Noor Edeen Irjan • Fiber networks and defensive security](banner.svg)
+![Noor Edeen Irjan • Cybersecurity and AI research](banner.svg)
 
 # Noor Edeen Irjan
 
-Technical Support Engineer · Palestine · [Portfolio](https://nooredeenirjan.github.io/) · [LinkedIn](https://www.linkedin.com/in/noor-edeen-irjan-b1b3b7252/)
+**Cybersecurity & AI Researcher** · Palestine · [Portfolio](https://nooredeenirjan.github.io/) · [LinkedIn](https://www.linkedin.com/in/noor-edeen-irjan-b1b3b7252/)
 
-I work with fiber access networks and ISP infrastructure. My favorite troubleshooting question is simple. What measurement would change our diagnosis?
+I study how defenders can distinguish suspicious behavior from routine mistakes. My interests include security operations, open-source intelligence (OSINT) and machine learning for anomaly detection.
 
 ## Security & OSINT lab
 
@@ -13,15 +13,17 @@ I work with fiber access networks and ISP infrastructure. My favorite troublesho
 
 Both tools run in the browser with synthetic examples. [Source and tests](https://github.com/NoorEdeenIrjan/NoorEdeenIrjan.github.io)
 
-## Engineering notebook
+## Research question
 
-**[Fiber Ledger](https://github.com/NoorEdeenIrjan/irjan-fiber-ledger)** · Optical link calculator in JavaScript for Node.js and the browser. It checks both ends of a receiver’s power range. A link with enough power at maximum loss can still overload a receiver at minimum loss.
+**Can an anomaly model reduce false alarms without missing incidents?**
 
-[Run the interactive experiment](https://nooredeenirjan.github.io/#lab) · [Read the Arabic guide](https://github.com/NoorEdeenIrjan/irjan-fiber-ledger/blob/main/README.ar.md) · [See the tests](https://github.com/NoorEdeenIrjan/irjan-fiber-ledger/actions)
+My starting point is a transparent rule. The login tool flags a success after three failures within five minutes. A forgotten password can produce the same pattern. To evaluate an AI model against this baseline, I would compare false alerts at the same detection rate on held-out, labeled events.
 
-My research interests include defensive log analysis, network monitoring and reproducible testing. I use synthetic examples so others can repeat the experiment without customer data.
+The published tools use deterministic rules. The model comparison is a research proposal.
 
 ## Background
+
+- Technical support experience in telecommunications and network infrastructure.
 
 - Computer Information Systems, Information Security track — Al-Quds Open University
 - Smart Building Systems diploma — Palestine Polytechnic University
